@@ -49,6 +49,4 @@ Arabic-first client work: a QR restaurant menu with WhatsApp ordering, a bilingu
 
 ## 📊 GitHub stats
 
-![Mo's GitHub stats](https://github-readme-stats.vercel.app/api?username=momaged3231-maker&show_icons=true&hide_border=true&count_private=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=momaged3231-maker&layout=compact&hide_border=true)
+![Followers](https://img.shields.io/github/followers/momaged3231-maker?label=Followers&style=flat-square) ![Stars](https://img.shields.io/github/stars/momaged3231-maker?label=Stars&style=flat-square&affiliations=OWNER) ![Last commit](https://img.shields.io/github/last-commit/momaged3231-maker/waselerp?label=Last%20commit&style=flat-square)
